@@ -1,0 +1,184 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  scroll-behavior: smooth;
+  background-color: #f4f4f4;
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(135deg, #0d6efd, #6610f2);
+  color: #fff;
+  padding: 100px 20px;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.hero .hero-img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid #fff;
+  transition: transform 0.5s;
+}
+
+.hero .hero-img:hover {
+  transform: scale(1.05);
+}
+
+.hero a.btn {
+  font-weight: bold;
+  padding: 12px 25px;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+}
+
+.hero a.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* Section Title */
+.section-title {
+  color: #0d6efd;
+  font-weight: bold;
+  font-size: 2rem;
+}
+/* ===== About Section ===== */
+.about-section {
+  background: #f9fbff;
+  color: #1a1a2e;
+  overflow: hidden;
+}
+
+.about-img {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  transition: all 0.4s ease;
+}
+
+.about-img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 25px rgba(0, 120, 255, 0.3);
+}
+
+.about-title {
+  font-size: 2rem;
+  color: #0d6efd;
+}
+
+.about-title .underline {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 4px;
+  background: #0d6efd;
+  border-radius: 2px;
+  margin-top: 6px;
+}
+
+.lead {
+  line-height: 1.8;
+  font-size: 1.1rem;
+}
+
+.small-info i {
+  width: 20px;
+  text-align: center;
+}
+
+.about-buttons .btn {
+  border-radius: 30px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.about-buttons .btn-primary {
+  background: linear-gradient(135deg, #0078ff, #00c6ff);
+  border: none;
+}
+
+.about-buttons .btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 120, 255, 0.3);
+}
+
+.about-buttons .btn-outline-primary {
+  border-width: 2px;
+}
+
+.about-buttons .btn-outline-primary:hover {
+  background: #0078ff;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .about-img {
+    width: 180px;
+    height: 180px;
+  }
+
+  .about-buttons .btn {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+}
+
+/* Education Cards */
+#education .card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#education .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+#education .icon {
+  flex-shrink: 0;
+}
+
+
+/* Cards & Projects */
+.project-card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Experience Cards */
+.experience-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.experience-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+.experience-card .icon {
+  flex-shrink: 0;
+}
+
+.experience-card {
+  background-color: #f8f9fa;
+  color: #212529;
+  border: none;
+  transition: transform 0.3s ease;
+}
+
+.experience-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Progress Bars */
+.progress {
+  height: 25px;
+}
+
+.progress-bar {
+  font-weight: bold;
+}
